@@ -1,0 +1,11 @@
+{
+  "name": "RHS Phaser Coding Lab",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  "postCreateCommand": "npm install --no-audit --no-fund",
+  "postAttachCommand": "bash .devcontainer/start.sh",
+  "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": { "label": "Phaser game", "onAutoForward": "openPreview" }
+  }
+}
+
